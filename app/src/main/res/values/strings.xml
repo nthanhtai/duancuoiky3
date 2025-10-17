@@ -1,0 +1,37 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">Voice Glide</string>
+    <string name="status_hint">Nghe thấy: nói "hey video" hoặc lệnh…</string>
+
+    <!-- Nút/ô tả chung -->
+    <string name="cd_settings">Cài đặt</string>
+    <string name="cd_mic">Nút micro</string>
+    <string name="cd_back">Quay lại</string>
+    <string name="cd_next">Tiếp theo</string>
+    <string name="cd_play">Phát / Tạm dừng</string>
+    <string name="cd_like">Thả tim</string>
+    <string name="cd_home">Thoát hoàn toàn</string>
+
+    <!-- Quick tiles -->
+    <string name="tiktok">TikTok</string>
+    <string name="facebook">Facebook</string>
+    <string name="instagram">Instagram</string>
+    <string name="youtube">YouTube</string>
+    <string name="cd_open_tiktok">Mở TikTok</string>
+    <string name="cd_open_facebook">Mở Facebook</string>
+    <string name="cd_open_instagram">Mở Instagram</string>
+    <string name="cd_open_youtube">Mở YouTube</string>
+    <string name="a11y_summary">Điều khiển màn hình bằng giọng nói</string>
+    <string name="a11y_desc">Cho phép ứng dụng thực hiện cử chỉ (vuốt/tap) theo lệnh giọng nói.</string>
+    <string name="noti_title">Voice Glide đang chạy nền</string>
+    <string name="noti_listening">Đang lắng nghe nền</string>
+    <string name="noti_paused">Tạm dừng lắng nghe</string>
+    <string name="noti_action_exit">Tắt</string>
+    <string name="setting_listen_bg">Nghe liên tục nền</string>
+    <string name="setting_listen_bg_switch">Bật lắng nghe nền</string>
+    <string name="setting_sensitivity">Độ nhạy</string>
+    <string name="setting_gesture_ms">Thời gian vuốt (ms)</string>
+    <string name="setting_tap_ms">Thời gian tap (ms)</string>
+    <string name="setting_gap_ms">Khoảng cách double‑tap (ms)</string>
+    <string name="setting_ignore_doze">Bỏ tối ưu pin (khuyến nghị)</string>
+</resources>

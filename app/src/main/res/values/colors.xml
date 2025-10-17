@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="bg_dark">#121212</color>
+    <color name="bg_light">#FFFFFF</color>
+    <color name="bg_start">#0E0A1F</color>
+    <color name="bg_center">#1A1240</color>
+    <color name="bg_end">#2A0E3D</color>
+    <color name="indigo">#2B2073</color>
+    <color name="violet">#6C63FF</color>
+    <color name="magenta">#FF4FB7</color>
+    <color name="pink">#FF77C9</color>
+    <color name="btn_blue_start">#6B5BFF</color>
+    <color name="btn_blue_mid">#5B52E6</color>
+    <color name="btn_blue_end">#2A86FF</color>
+    <color name="accent_pink">#FF3CAC</color>
+    <color name="accent_violet">#784BA0</color>
+    <color name="accent_blue">#2B86C5</color>
+    <color name="color_primary">#6200EE</color>
+    <color name="color_primary_variant">#3700B3</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_secondary">#03DAC6</color>
+    <color name="color_secondary_variant">#018786</color>
+    <color name="color_on_secondary">#000000</color>
+    <color name="white80">#CCFFFFFF</color>
+    <color name="white60">#99FFFFFF</color>
+    <color name="glass_stroke">#33FFFFFF</color>
+    <color name="accent">#7A67F8</color>
+    <color name="ink">#CCFFFFFF</color>
+    <color name="shadow_dark">#1A000000</color>
+    <color name="shadow_light">#26FFFFFF</color>
+
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme chính của app -->
+    <style name="Theme.VoiceGlide" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Thanh trạng thái & điều hướng -->
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+
+        <!-- Nền mặc định cho toàn window -->
+        <item name="android:windowBackground">@drawable/bg_app</item>
+
+        <!-- Màu Material cơ bản (để widget không báo thiếu) -->
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorPrimaryVariant">@color/color_primary_variant</item>
+        <item name="colorOnPrimary">@color/color_on_primary</item>
+
+        <item name="colorSecondary">@color/color_secondary</item>
+        <item name="colorSecondaryVariant">@color/color_secondary_variant</item>
+        <item name="colorOnSecondary">@color/color_on_secondary</item>
+    </style>
+</resources>
